@@ -121,9 +121,9 @@ calculator.html
 ```
 
 ## OUTPUT
-<img src="Result.png">
 <img src="Sum.png">
-  
+<img src="Result.png">
+
 ## RESULT
 
 Thus, a JavaScript-based calculator was successfully designed and developed to perform basic arithmetic operations using HTML, CSS, and JavaScript.
