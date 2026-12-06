@@ -122,7 +122,7 @@ calculator.html
 
 ## OUTPUT
 <img src="Result.png">
-<img src="Sum.png
+<img src="Sum.png">
   
 ## RESULT
 
